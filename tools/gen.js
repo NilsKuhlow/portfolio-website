@@ -53,10 +53,12 @@ const P = [
       'Monet steht am Ufer und sieht dem Eis zu, wie es geht. In diesen 19 Stunden habe ich dasselbe getan. Ich habe die Blumen nicht festgehalten. Ich bin bei ihnen geblieben, während sie gingen.',
     ],
     imgs: [] },
-  { id: 'staedtebau-2', dir: 'staedtebau-2', t: 'Grünraum³', year: '2026', sub: 'Städtebau + Gebäudelehre II · Freiraum, Pinneberg',
-    meta: '3. Semester · WS 2026/27 · Städtebau + Gebäudelehre II, Step I · mit Lea Hamel, Melia Schulz und Kai Ehrich',
-    text: ['Ein städtebaulicher Entwurf in Pinneberg: Baufelder, Wege und Wasser werden zu einem neuen Quartier mit Marktplatz und grünen Innenhöfen geordnet.', 'Der Freiraum ist dabei nicht Restfläche, sondern Gerüst des Entwurfs, bis hin zu einem standortgerechten Pflanzschema.'],
-    imgs: [['hero.jpg', 'Lageplan'], ['g1.jpg', 'Freiraum · Collage'], ['g2.jpg', 'Der Marktplatz'], ['g3.jpg', 'Innenhof mit Gemeinschaftsgärten'], ['g4.jpg', 'Arbeitsmodell'], ['g6.jpg', 'Pflanzung · standortgerecht und heimisch']] },
+  { id: 'staedtebau-2', dir: 'staedtebau-2', t: 'Hand in Hand', year: '2026', sub: 'Städtebau + Gebäudelehre II · Quartier, Pinneberg',
+    meta: '3. Semester · WS 2026/27 · Städtebau + Gebäudelehre II · 2. Platz · mit Lea Hamel, Melia Schulz und Kai Ehrich',
+    desc: 'Entwurf für ein neues Quartier in Rehmenfeld, Pinneberg. Städtebau + Gebäudelehre II, 2. Platz.',
+    text: ['Wir haben für einen Acker in Pinneberg-Rehmenfeld ein neues Quartier entworfen. Außen herum liegt ein grüner Ring, von dem das Grün bis zwischen die Häuser reicht. Die Häuser stehen an einer Hauptachse mit Marktplatz und in Fingern, die davon abgehen und nach außen kleinteiliger werden. Im Erdgeschoss sind Gemeinschaftsräume, darüber WGs und Familienwohnungen.'],
+    // Reihenfolge wie in der Endpräsentation
+    imgs: [['hero.jpg', 'Quartiersgarten · Rendering'], ['g1.jpg', 'Leitkonzept · grüner Ring'], ['g2.jpg', 'Herleitung der Setzung'], ['g3.jpg', 'Schwarzplan'], ['g4.jpg', 'Lageplan'], ['g5.jpg', 'Vom Acker zum Landschaftsquartier'], ['g6.jpg', 'Vogelperspektive'], ['g7.jpg', 'Lageplanausschnitt mit Erdgeschossen'], ['g8.jpg', 'Grundrisse'], ['g9.jpg', 'Ansicht · grüne Holzschalung'], ['g10.jpg', 'Marktplatz · Rendering']] },
   { id: 'staedtebau-1', dir: 'staedtebau-1', t: 'Ein stiller Hochpunkt', year: '2026', sub: 'Städtebau + Gebäudelehre I · Modell',
     meta: '2. Semester · SoSe 2026 · Städtebau + Gebäudelehre I · mit Kai Ehrich, Philipp Tomschin, Jerome Gilbert und Richard Muth',
     text: ['Aus der Analyse des Stadtgefüges, mit Schwarzplan, Nolli-Plan und Palimpsest, entstand die Suche nach einer Lücke. Sie wird mit einem Hochpunkt besetzt, der sich nicht aufdrängt.', 'Das Modell im Maßstab 1:100 schichtet rot gebeizte Holzblöcke und gegossene Elemente zu zwei Türmen, die eine Mitte freilassen.'],
@@ -126,7 +128,7 @@ write('index.html', page({ title: 'Nils Kuhlow', desc: 'Nils Kuhlow, Architektur
 write('arbeiten/index.html', page({
   title: 'arbeiten · Nils Kuhlow', desc: 'Ausgewählte Arbeiten aus dem Architekturstudium an der Hochschule Wismar.', section: 'arbeiten',
   body: [
-    '    <p class="label">ausgewählte arbeiten, stand 11/2026</p>',
+    '    <p class="label">ausgewählte arbeiten, stand 12/2026</p>',
     '    <ul class="list">',
     ...P.map((p) => '      <li><a class="row" href="/arbeiten/' + p.id + '/"><span class="head">' + p.year + '</span><span class="head">' + esc(p.t) + '</span><span class="sub">' + esc(p.sub.split(' · ')[0]) + '</span></a></li>'),
     '    </ul>',

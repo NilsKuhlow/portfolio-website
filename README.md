@@ -14,7 +14,7 @@ kontakt/index.html
 404.html
 style.css                  das gesamte Design
 assets/projects/<projekt>/ Bilder (hero.jpg, g1.jpg …)
-favicon.svg, CNAME         (kein Lebenslauf online: auf Anfrage über kontakt)
+favicon.svg, favicon.ico, apple-touch-icon.png, CNAME  (kein Lebenslauf online: auf Anfrage über kontakt)
 assets/fonts/              EB Garamond (Leseschrift, lokal)
 tools/gen.js               erzeugt alle HTML-Seiten
 tools/resize.ps1           verkleinert Bilder auf 2000 px

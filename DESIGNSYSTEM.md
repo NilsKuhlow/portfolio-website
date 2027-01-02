@@ -51,6 +51,7 @@ Sie werden über `<body class="s-arbeiten">` usw. gesetzt und landen in `--accen
 - **Projektseite:** Titel, Meta-Zeile, kurzer Text (höchstens 3 Sätze), dann Bilder untereinander. Jedes zweite Bild ist versetzt und schmaler. Unter jedem Bild steht eine winzige graue Unterschrift
 - **Auszeichnung:** nur bei Projekten mit Preis (Feld `award` in `gen.js`). Auf der Projektseite direkt unter dem Titel, 13 px, 700, `--ink`; in der Liste als dritte Zeile, 11 px, 700. Keine Farbe, kein Zeichen
 - **Weiterblättern:** am Ende „← arbeiten“ und „nächstes →“
+- **Icon:** N und K teilen sich einen Stamm, `--ostsee` auf Weiß. Vorlage ist `favicon.svg`; `favicon.ico` (16, 32, 48 px) und `apple-touch-icon.png` (180 px) haben dieselbe Form. Bei Änderungen alle drei erneuern und `?v=` in `gen.js` hochzählen
 - **Links im Text:** `--ink` mit 1 px Unterstreichung in `--line`. Beim Hover wechselt die Unterstreichung zur Seitenfarbe
 
 ## Ton

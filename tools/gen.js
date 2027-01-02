@@ -54,11 +54,12 @@ const P = [
     ],
     imgs: [] },
   { id: 'staedtebau-2', dir: 'staedtebau-2', t: 'Hand in Hand', year: '2026', sub: 'Städtebau + Gebäudelehre II · Quartier, Pinneberg',
-    meta: '3. Semester · WS 2026/27 · Städtebau + Gebäudelehre II · 2. Platz · mit Lea Hamel, Melia Schulz und Kai Ehrich',
-    desc: 'Entwurf für ein neues Quartier in Rehmenfeld, Pinneberg. Städtebau + Gebäudelehre II, 2. Platz.',
+    award: '2. Preis im studentischen Wettbewerb',
+    meta: '3. Semester · WS 2026/27 · Städtebau + Gebäudelehre II · mit Lea Hamel, Melia Schulz und Kai Ehrich',
+    desc: 'Entwurf für ein neues Quartier in Rehmenfeld, Pinneberg. Städtebau + Gebäudelehre II, 2. Preis im studentischen Wettbewerb.',
     text: ['Wir haben für einen Acker in Pinneberg-Rehmenfeld ein neues Quartier entworfen. Außen herum liegt ein grüner Ring, von dem das Grün bis zwischen die Häuser reicht. Die Häuser stehen an einer Hauptachse mit Marktplatz und in Fingern, die davon abgehen und nach außen kleinteiliger werden. Im Erdgeschoss sind Gemeinschaftsräume, darüber WGs und Familienwohnungen.'],
     // Reihenfolge wie in der Endpräsentation
-    imgs: [['hero.jpg', 'Quartiersgarten · Rendering'], ['g1.jpg', 'Leitkonzept · grüner Ring'], ['g2.jpg', 'Herleitung der Setzung'], ['g3.jpg', 'Schwarzplan'], ['g4.jpg', 'Lageplan'], ['g5.jpg', 'Vom Acker zum Landschaftsquartier'], ['g6.jpg', 'Vogelperspektive'], ['g7.jpg', 'Lageplanausschnitt mit Erdgeschossen'], ['g8.jpg', 'Grundrisse'], ['g9.jpg', 'Ansicht · grüne Holzschalung'], ['g10.jpg', 'Marktplatz · Rendering']] },
+    imgs: [['hero.jpg', 'Urbaner Finger · Rendering'], ['g1.jpg', 'Leitkonzept · grüner Ring'], ['g2.jpg', 'Herleitung der Setzung'], ['g3.jpg', 'Schwarzplan'], ['g4.jpg', 'Lageplan'], ['g5.jpg', 'Vom Acker zum Landschaftsquartier'], ['g6.jpg', 'Vogelperspektive'], ['g7.jpg', 'Lageplanausschnitt mit Erdgeschossen'], ['g8.jpg', 'Grundrisse'], ['g9.jpg', 'Ansicht · grüne Holzschalung'], ['g10.jpg', 'Grüner Finger · Rendering']] },
   { id: 'staedtebau-1', dir: 'staedtebau-1', t: 'Ein stiller Hochpunkt', year: '2026', sub: 'Städtebau + Gebäudelehre I · Modell',
     meta: '2. Semester · SoSe 2026 · Städtebau + Gebäudelehre I · mit Kai Ehrich, Philipp Tomschin, Jerome Gilbert und Richard Muth',
     text: ['Aus der Analyse des Stadtgefüges, mit Schwarzplan, Nolli-Plan und Palimpsest, entstand die Suche nach einer Lücke. Sie wird mit einem Hochpunkt besetzt, der sich nicht aufdrängt.', 'Das Modell im Maßstab 1:100 schichtet rot gebeizte Holzblöcke und gegossene Elemente zu zwei Türmen, die eine Mitte freilassen.'],
@@ -130,7 +131,7 @@ write('arbeiten/index.html', page({
   body: [
     '    <p class="label">ausgewählte arbeiten, stand 12/2026</p>',
     '    <ul class="list">',
-    ...P.map((p) => '      <li><a class="row" href="/arbeiten/' + p.id + '/"><span class="head">' + p.year + '</span><span class="head">' + esc(p.t) + '</span><span class="sub">' + esc(p.sub.split(' · ')[0]) + '</span></a></li>'),
+    ...P.map((p) => '      <li><a class="row" href="/arbeiten/' + p.id + '/"><span class="head">' + p.year + '</span><span class="head">' + esc(p.t) + '</span><span class="sub">' + esc(p.sub.split(' · ')[0]) + '</span>' + (p.award ? '<span class="award">' + esc(p.award) + '</span>' : '') + '</a></li>'),
     '    </ul>',
   ].join('\n'),
 }));
@@ -234,6 +235,7 @@ P.forEach((p, i) => {
     title: p.t + ' · Nils Kuhlow', desc: p.desc || p.text[0], section: 'arbeiten',
     body: [
       '    <h1 class="title">' + esc(p.t) + '</h1>',
+      ...(p.award ? ['    <p class="award">' + esc(p.award) + '</p>'] : []),
       '    <p class="meta">' + esc(p.year + ' · ' + p.meta) + '</p>',
       ...intro,
       ...(figs.length ? ['    <div class="figures">', ...figs, '    </div>'] : []),

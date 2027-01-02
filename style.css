@@ -101,6 +101,7 @@ p { margin: 0 0 1em; }
   text-transform: uppercase;
 }
 
+.award { margin: 4px 0 0; font-weight: 700; } /* Auszeichnung, direkt unter dem Titel */
 .meta { margin: 8px 0 0; font-size: 11px; color: var(--grey); }
 
 .text { max-width: 34em; margin-top: 32px; }
@@ -127,6 +128,7 @@ p { margin: 0 0 1em; }
 .list .row { display: grid; grid-template-columns: 5em 1fr; }
 .list .row > :first-child { white-space: nowrap; }
 .list .sub { grid-column: 2; color: var(--grey); font-size: 11px; }
+.list .award { grid-column: 2; margin: 0; font-size: 11px; }
 .list a .head { transition: color 120ms ease; }
 .list a:hover .head { color: var(--accent); }
 
